@@ -1,0 +1,114 @@
+﻿============================================================
+STEP 1: How many error_code chunks are indexed?
+============================================================
+Found 20 error_code chunks
+
+  Chunk 0: product=U82 | heading=10.1.1 Error | section=General
+  Text preview: [Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330] 10.1.1 Error code descriptions Error code Description
+
+  Chunk 1: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 136] 9 FAULT CODES 0459 287 601 - 31 - ⌐ ESAB AB 2024 2. If the error persists, send for a service technician.
+
+  Chunk 2: product=U6 | heading=12 Communication | section=General
+  Text preview: [Source: Product_U6_Servicemanual.pdf (U6) | 12 Communication > General | Chunk 118] 12 Communication error (warning) X X X X
+
+  Chunk 3: product=U6 | heading=12 Communication | section=General
+  Text preview: [Source: Product_U6_Servicemanual.pdf (U6) | 12 Communication > General | Chunk 87] 12 Communication error (warning) X X X X X
+
+  Chunk 4: product=U6 | heading=26 Program | section=General
+  Text preview: [Source: Product_U6_Servicemanual.pdf (U6) | 26 Program > General | Chunk 97] 26 Program operating fault X X X
+
+  Chunk 5: product=U6 | heading=26 Program | section=General
+  Text preview: [Source: Product_U6_Servicemanual.pdf (U6) | 26 Program > General | Chunk 125] 26 Program operating fault X X
+
+  Chunk 6: product=U6 | heading=9.3 Fault | section=9.3 Fault
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > 9.3 Fault | Chunk 133] 9.3 Fault code descriptions Below are described event codes at which the user himself can take corrective action. If any ot
+
+  Chunk 7: product=U82 | heading=10 TOOLS | section=General
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355] 10 TOOLS 0460 896 601 - 73 - ⌐ ESAB AB 2024 Error code Description
+
+  Chunk 8: product=U82 | heading=10 TOOLS | section=General
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 336] 10 TOOLS 0460 896 601 - 71 - ⌐ ESAB AB 2024 Error code Description
+
+  Chunk 9: product=U82 | heading=10 TOOLS | section=General
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 366] 10 TOOLS 0460 896 601 - 74 - ⌐ ESAB AB 2024 Error code Description
+
+  Chunk 10: product=FEED3004 4804 | heading=12 Communication | section=General
+  Text preview: [Source: Product_Feed3004_4804_servicemanual.pdf (FEED3004 4804) | 12 Communication > General | Chunk 57] 12 Communication error (warning) x x x x
+
+  Chunk 11: product=U82 | heading=10 TOOLS | section=General
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 345] 10 TOOLS 0460 896 601 - 72 - ⌐ ESAB AB 2024 Error code Description
+
+  Chunk 12: product=ARISTO U5000I | heading=12 Communication | section=General
+  Text preview: [Source: Product_Aristo_U5000i_Servicemanual.pdf (ARISTO U5000I) | 12 Communication > General | Chunk 83] 12 Communication error (warning) x x x x
+
+  Chunk 13: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 165] 9 FAULT CODES 0459 287 601 - 35 - ⌐ ESAB AB 2024
+
+  Chunk 14: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 146] 9 FAULT CODES 0459 287 601 - 33 - ⌐ ESAB AB 2024
+
+  Chunk 15: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 155] 9 FAULT CODES 0459 287 601 - 34 - ⌐ ESAB AB 2024
+
+  Chunk 16: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 131] 9 FAULT CODES 9.1 General Fault codes are used to indicate that a fault has occurred in the equipment. They are shown in the 
+
+  Chunk 17: product=ARISTO U5000I | heading=26 Program | section=General
+  Text preview: [Source: Product_Aristo_U5000i_Servicemanual.pdf (ARISTO U5000I) | 26 Program > General | Chunk 92] 26 Program operating fault x x 27 O u to fw i r e x
+
+  Chunk 18: product=U6 | heading=9 FAULT CODES | section=General
+  Text preview: [Source: Product_U6_Manual.pdf (U6) | 9 FAULT CODES > General | Chunk 130] 9 FAULT CODES 0459 287 601 - 30 - ⌐ ESAB AB 2024
+
+  Chunk 19: product=W82 | heading=6 High | section=General
+  Text preview: [Source: W82 Service Manual.pdf (W82) | 6 High > General | Chunk 228] 6 High temperature Error code from external source Action: Check manual for connected units.  --- PAGE 86 --- FAULT INDICATIONS 07
+
+============================================================
+STEP 2: Testing individual error code retrieval
+============================================================
+
+--- Query: 'error 5 on U82' ---
+  Top result distance: 0.422
+  Heading: 10 TOOLS
+  Section: General
+  Category: error_code
+  Error number '5' found in text? False
+  *** PROBLEM: Error number not in retrieved chunk! ***
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355] 10 TOOLS 0460 896 601 - 73 - ⌐ ESAB AB 2024 Error code Description
+
+--- Query: 'error 17 on U82' ---
+  Top result distance: 0.598
+  Heading: 10 TOOLS
+  Section: General
+  Category: error_code
+  Error number '17' found in text? False
+  *** PROBLEM: Error number not in retrieved chunk! ***
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355] 10 TOOLS 0460 896 601 - 73 - ⌐ ESAB AB 2024 Error code Description
+
+--- Query: 'error 23 on U82' ---
+  Top result distance: 0.551
+  Heading: 10 TOOLS
+  Section: General
+  Category: error_code
+  Error number '23' found in text? False
+  *** PROBLEM: Error number not in retrieved chunk! ***
+  Text preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355] 10 TOOLS 0460 896 601 - 73 - ⌐ ESAB AB 2024 Error code Description
+
+--- Query: 'error 8 on W82' ---
+  Top result distance: 0.606
+  Heading: 85 Error
+  Section: General
+  Category: error_code
+  Error number '8' found in text? False
+  *** PROBLEM: Error number not in retrieved chunk! ***
+  Text preview: [Source: W82 Service Manual.pdf (W82) | 85 Error > General | Chunk 99] 85 Error code description û W82 .................................................................
+
+--- Query: 'error 3 on Aristo' ---
+  NO RESULTS for product ARISTO
+  Fallback (no filter): 3 results, top dist=0.920
+  Fallback product: ARISTO U5000I
+
+============================================================
+STEP 3: Scanning for error table content in U82 chunks
+============================================================
+Total U82 chunks found: 20

@@ -1,0 +1,202 @@
+﻿Found 20 U82 error_code chunks
+
+============================================================
+CHUNK 0 | heading=10.1.1 Error | chunk_index=329
+============================================================
+[Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330]
+10.1.1 Error code descriptions
+Error code Description
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: []
+
+============================================================
+CHUNK 1 | heading=10 TOOLS | chunk_index=354
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355]
+10 TOOLS
+0460 896 601 - 73 - ⌐ ESAB AB 2024
+Error code Description
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['10']
+
+============================================================
+CHUNK 2 | heading=10 TOOLS | chunk_index=335
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 336]
+10 TOOLS
+0460 896 601 - 71 - ⌐ ESAB AB 2024
+Error code Description
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['10']
+
+============================================================
+CHUNK 3 | heading=10 TOOLS | chunk_index=365
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 366]
+10 TOOLS
+0460 896 601 - 74 - ⌐ ESAB AB 2024
+Error code Description
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['10']
+
+============================================================
+CHUNK 4 | heading=10 TOOLS | chunk_index=344
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 345]
+10 TOOLS
+0460 896 601 - 72 - ⌐ ESAB AB 2024
+Error code Description
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['10']
+
+============================================================
+CHUNK 5 | heading=10.1.1 Error | chunk_index=99
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS > 10.1 Error > 10.1.1 Error | Chunk 100]
+10.1.1 Error code descriptions ........................................................................
+70
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: []
+
+============================================================
+CHUNK 6 | heading=10.1 Error | chunk_index=325
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS
+MAIN MENU > 10.1 Error | Chunk 326]
+10.1 Error log
+MAIN MENU ╗ TOOLS ╗ ERROR LOG
+Error management codes are used to indicate that a error has occurred in the welding
+process. This is specified in the display with the aid of a popup menu. An exclamation mark
+appears in the top right corner of the display.
+NOTE!
+disappears from the display as soon as you go into the error log menu.
+All errors that arise during the use of the welding equipment are documented as error
+messages in the error log. Up to 99 error messages can be saved. If the error log becomes
+full, i.e. if 99 error messages have been saved, the oldest message is automatically deleted
+when the next error occurs.
+The following information can be read in the error log menu:
+ò The index number
+...
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: []
+
+============================================================
+CHUNK 7 | heading=10.1 Error | chunk_index=326
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 TOOLS
+MAIN MENU > 10.1 Error | Chunk 327]
+PAGE 70 ---
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: []
+
+============================================================
+CHUNK 8 | heading=11 Servo | chunk_index=341
+============================================================
+[Source: U82 Manual.pdf (U82) | 11 Servo > General | Chunk 342]
+11 Servo error
+Error code from external source
+Action: Check manual for connected units.
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['11']
+
+============================================================
+CHUNK 9 | heading=10 Power | chunk_index=340
+============================================================
+[Source: U82 Manual.pdf (U82) | 10 Power > General | Chunk 341]
+10 Power supply 3
+Error code from external source
+Action: Check manual for connected units.
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['10']
+
+============================================================
+CHUNK 10 | heading=2 Error | chunk_index=328
+============================================================
+[Source: U82 Manual.pdf (U82) | 2 Error > General | Chunk 329]
+2
+Error in battery-driven memory
+DELETE DELETE ALL UPDATE VIEW TOTAL QUIT
+Units
+1 = cooling unit 4 = remote control unit
+2 = power source 5 = AC-unit
+3 = wire feed unit 8 = control panel
+
+
+  Tab-separated numbers: []
+  Space-separated numbers: []
+  Standalone numbers: ['2', '1', '2', '3']
+
+============================================================
+CHUNK 11 | heading=10 TOOLS
+MAIN MENU | chunk_index=324
+============================================================
+python : Traceback 
+(most recent call last):
+At line:1 char:1
++ python scripts/dump_er
+ror_chunks.py 2>&1 | 
+Out-File -Encoding utf8 
+sc ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified: 
+(Tra    ceback (most 
+recent ca    ll 
+last)::String) [],     
+RemoteException
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+  File "C:\Users\bilamy\
+Desktop\Robot\PC_Bot\pro
+duct-care-agent\scripts\
+dump_error_chunks.py", 
+line 22, in <module>
+    print(text[:800])
+    ~~~~~^^^^^^^^^^^^
+  File "C:\Python313\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charma
+p_encode(input,self.erro
+rs,encoding_table)[0]
+           ~~~~~~~~~~~~~
+~~~~~~~~^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\u25ba' in position 
+121: character maps to 
+<undefined>

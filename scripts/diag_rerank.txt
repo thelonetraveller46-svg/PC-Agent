@@ -1,0 +1,13 @@
+Total combined before rerank: 14
+
+Top 5 after reranking:
+  Rank 1: adj_dist=-1.748 | base_dist=0.552 | heading=9 ERROR CODES | err_num=None | category=error_code
+           text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > General | Chunk 124] 9 ERROR CODES 0463 420 001 - 33 - © ESAB AB 2018
+  Rank 2: adj_dist=-1.645 | base_dist=0.655 | heading=9.1 Error code descriptions | err_num=None | category=error_code
+           text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions | Chunk 134] on: Restart the power source. If the error 
+  Rank 3: adj_dist=-1.619 | base_dist=0.681 | heading=Error 4 | err_num=4 | category=error_code
+           text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Error code descriptions | Chunk 129] Err 4 Communicati
+  Rank 4: adj_dist=-1.462 | base_dist=0.838 | heading=Error 7 | err_num=7 | category=error_code
+           text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > General > Error code descriptions | Chunk 135] Err 7 OCV fault The OCV is too high o
+  Rank 5: adj_dist=-1.429 | base_dist=0.871 | heading=Error 38 | err_num=38 | category=error_code
+           text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | General > 9.1 Error code descriptions ..............................................................

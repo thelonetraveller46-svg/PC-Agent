@@ -1,0 +1,13 @@
+﻿Stage C with search_query='error renegade': 1 results
+  heading=Error 3 err=3 dist=0.974
+  text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Error code descriptions | Chunk 128] Err 3 Power supply fault The power supply to the power source is to
+
+Stage C with query='error 3 on renegade': 1 results
+  heading=Error 3 err=3
+
+_normalize_query('error 3 on renegade') = 'error 3 on renegade'
+
+Stage A results count: 20
+
+Stage C result dedup check: is_dup=True
+  key: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Erro

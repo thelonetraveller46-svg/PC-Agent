@@ -1,0 +1,37 @@
+--- Initializing Knowledge Base ---
+
+--- Testing KnowledgeBase.search directly ---
+
+QUERY: 'What is burnback?'
+  Result 1 (dist: 1.3769785165786743): y is replaced with amperage estimate. During and after welding the welding current measure values ar... | Metadata: {'source': 'U6 Manual.pdf', 'product_id': 'U6', 'category': 'uploaded_document', 'chunk_index': 13}
+  Result 2 (dist: 1.3774669170379639): e estimate settings tolerance P Crater fill final wire feed speed b Crater fill final voltage O Weld... | Metadata: {'source': 'MA25 Pulse Manual.pdf', 'product_id': 'MA25', 'category': 'uploaded_document', 'chunk_index': 11}
+  Result 3 (dist: 1.5116145610809326): Repeat failure criteria: Same failure mode occurring in >3 units within 6 months, or >5% field retur... | Metadata: {'category': 'field_failure', 'topic': 'repeat_failure_definition'}
+  Result 4 (dist: 1.534325122833252): e final wire feed speed and lower the wire feed speed to 3.5 m/min. The final wire feed speed will a... | Metadata: {'source': 'U82 Manual.pdf', 'category': 'uploaded_document', 'chunk_index': 32, 'product_id': 'U82'}
+  Result 5 (dist: 1.5667916536331177): ature to OFF to prevent switching off the background lighting. The display will stay on all the time... | Metadata: {'category': 'uploaded_document', 'product_id': 'U82', 'chunk_index': 69, 'source': 'U82 Manual.pdf'}
+
+QUERY: 'software version'
+  Result 1 (dist: 1.2384159564971924): on and User Guide  Project    Date  2019-04-30  Security    Page  3 (77)    1 Introduction   This do... | Metadata: {'source': 'Rebel Service Tool Manual.pdf', 'category': 'uploaded_document', 'chunk_index': 4}
+  Result 2 (dist: 1.27243971824646):   Author(s)     Phone  ESAB Service  Document type   Technical  description  Document id     Rev  Re... | Metadata: {'category': 'uploaded_document', 'chunk_index': 0, 'source': 'Rebel Service Tool Manual.pdf'}
+  Result 3 (dist: 1.29520583152771): te  them as per above structure.      Download the latest software files for the respective model fr... | Metadata: {'category': 'uploaded_document', 'chunk_index': 11, 'source': 'Rebel Service Tool Manual.pdf'}
+  Result 4 (dist: 1.3051319122314453): bit_0A.14.00\Volume\setup.exe file. Select default options when navigating th rough  installation wi... | Metadata: {'chunk_index': 10, 'category': 'uploaded_document', 'source': 'Rebel Service Tool Manual.pdf'}
+  Result 5 (dist: 1.316980242729187): . This selection is required to automatically set the locat ion of software files.   The default val... | Metadata: {'source': 'Rebel Service Tool Manual.pdf', 'category': 'uploaded_document', 'chunk_index': 15}
+
+QUERY: 'IGBT replacement'
+  Result 1 (dist: 0.7018657326698303): When replacing IGBT modules in power electronics, ensure thermal performance is equivalent or better... | Metadata: {'topic': 'component_replacement', 'category': 'power_electronics'}
+  Result 2 (dist: 0.828360915184021): ee also Page 26. If an IGBT transistor in a pair(15Q1, 15Q2 or 15Q3, 15Q4) has failed, both transist... | Metadata: {'chunk_index': 18, 'category': 'uploaded_document', 'source': 'Aristo U5000i Service Manual.pdf', 'product_id': 'U5000I'}
+  Result 3 (dist: 0.8742799758911133): lative to the IGBT transistor. T ouch your hand and the short- -circuiting link to terminals 1, 2 an... | Metadata: {'category': 'uploaded_document', 'product_id': 'U5000I', 'chunk_index': 44, 'source': 'Aristo U5000i Service Manual.pdf'}
+  Result 4 (dist: 0.9117904305458069): ely to a torque of 2.5 Nm, and then further tighten them to 4.5 Nm. NB: The screws must be tightened... | Metadata: {'source': 'Aristo U5000i Service Manual.pdf', 'product_id': 'U5000I', 'category': 'uploaded_document', 'chunk_index': 45}
+  Result 5 (dist: 1.028852105140686): component on the board, unsolder and remove TR1. If there are additional faults on the board, replac... | Metadata: {'product_id': 'U5000I', 'chunk_index': 55, 'category': 'uploaded_document', 'source': 'Aristo U5000i Service Manual.pdf'}
+
+--- Inspecting All Documents in DB ---
+Total documents in DB: 454
+  Doc kb001: When replacing IGBT modules in power electronics, ensure thermal performance is equivalent or better... | {'topic': 'component_replacement', 'category': 'power_electronics'}
+  Doc kb002:  "Hello Sridevi" PCN impact analysis checklist: 1) Identify all affected products and BOM positions,... | {'topic': 'impact_analysis', 'category': 'pcn_eol'}
+  Doc kb003: Component obsolescence management: Monitor NRND (Not Recommended for New Design) notices quarterly. ... | {'topic': 'management_strategy', 'category': 'obsolescence'}
+  Doc kb004: Field failure root cause analysis: Check for repeat patterns across regions. Common power module fai... | {'topic': 'root_cause_analysis', 'category': 'field_failure'}
+  Doc kb005: Test verification for component changes: Minor changes (same manufacturer/family) require delta test... | {'category': 'test_verification', 'topic': 'test_scope'}
+  Doc kb006: Regional certification requirements: North America (UL, CSA, FCC), Europe (CE, RoHS, REACH), Asia Pa... | {'category': 'general', 'topic': 'certifications'}
+  Doc kb007: Approved alternate components for power modules: COMP-1001 alternates: COMP-1005 (preferred, drop-in... | {'category': 'obsolescence', 'topic': 'alternates'}
+  Doc kb008: Repeat failure criteria: Same failure mode occurring in >3 units within 6 months, or >5% field retur... | {'category': 'field_failure', 'topic': 'repeat_failure_definition'}
+  Doc kb009: Savage A40 Welding Helmet: Features a 100 x 50 mm (3.93 x 1.96 in.) viewing area with a wide field o... | {'category': 'product_knowledge', 'product_id': 'SAVAGE-A40'}
+  Doc kb010: The Savage A40 helmet uses a replaceable CR2450 lithium battery. It also features an external grind ... | {'product_id': 'SAVAGE-A40', 'category': 'product_knowledge'}

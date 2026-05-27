@@ -1,0 +1,35 @@
+﻿============================================================
+TEST 1: Check per-error-entry chunks exist
+============================================================
+  Error 5: found=True | meta_match=False | heading=10 TOOLS | dist=1.207
+    Preview: [Source: U82 Manual.pdf (U82) | 10 TOOLS > General | Chunk 355] | 10 TOOLS | 0460 896 601 - 73 - ⌐ ESAB AB 2024 | Error code D
+  Error 15: found=False | meta_match=False | heading=10 TOOLS | dist=1.128
+  Error 16: found=False | meta_match=False | heading=10 TOOLS | dist=1.100
+  Error 17: found=False | meta_match=False | heading=10 TOOLS | dist=1.236
+  Error 19: found=False | meta_match=False | heading=10.1.1 Error | dist=1.199
+  Error 22: found=False | meta_match=False | heading=10 TOOLS | dist=1.039
+  Error 23: found=False | meta_match=False | heading=10 TOOLS | dist=1.185
+
+============================================================
+TEST 2: Full retrieval pipeline test
+============================================================
+
+  Query: 'error 5 on U82' | error_num=5
+  Top result: heading=10.1.1 Error | error_number=None | adj_dist=-1.695
+  Text: [Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330] 10.1.1 Error code descriptions Error code Description
+  >> FAIL: Error number NOT in top result
+
+  Query: 'error 17 on U82' | error_num=17
+  Top result: heading=10.1.1 Error | error_number=None | adj_dist=-1.541
+  Text: [Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330] 10.1.1 Error code descriptions Error code Description
+  >> FAIL: Error number NOT in top result
+
+  Query: 'error 23 on U82' | error_num=23
+  Top result: heading=10.1.1 Error | error_number=None | adj_dist=-1.596
+  Text: [Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330] 10.1.1 Error code descriptions Error code Description
+  >> FAIL: Error number NOT in top result
+
+  Query: 'error 16 on U82' | error_num=16
+  Top result: heading=10.1.1 Error | error_number=None | adj_dist=-1.603
+  Text: [Source: U82 Manual.pdf (U82) | 2 Error > General > 10.1.1 Error | Chunk 330] 10.1.1 Error code descriptions Error code Description
+  >> FAIL: Error number NOT in top result

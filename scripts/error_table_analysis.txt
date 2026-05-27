@@ -1,0 +1,93 @@
+=== TEXT AROUND 'Lost contact' ===
+ excessive
+load.
+The current welding process is stopped.
+Action: Check the equipment to ensure that only one wire feed unit or
+remote control unit is connected. Turn off the mains power supply to reset
+the unit. If the error persists, send for a service technician.
+10 TOOLS
+0460 896 601 - 72 - ? ESAB AB 2024
+Error code Description
+15 Message lost in bus communication
+The microprocessor is unable to process incoming messages sufficiently
+quickly, with the result that information has been lost.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+16 High open-circuit voltage
+The open-circuit voltage has been too high.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+17 Lost contact with an other unit
+The current activities will be stopped and the welding start is prevented.
+This error can be caused by a brake in the connection (i.e. the CAN cable)
+between the welding data unit and an other unit. Which unit it concerns is
+displayed in the error log.
+Action: Check the CAN cabling. If the error persists, send for a service
+technician.
+19 Error in battery-driven memory
+The battery has lost voltage
+Action: Turn off the mains power supply to reset the unit. The control panel
+is reset. The settings are in English, with MIG/MAG, SHORT/SPRAY , Fe,
+CO2, 1.2 mm. If the error persists, send for a service technician.
+22 Overflow in transmit buffer
+The control panel is unable to transmit information to the other units at a
+sufficiently high speed.
+Action: Turn off the
+
+=== TEXT AFTER '10.1.1 Error code descriptions' (3000 chars) ===
+10.1.1 Error code descriptions ........................................................................
+70
+10.2 Export/Import ..........................................................................................
+74
+10.3 File manager ...........................................................................................
+75
+10.3.1 Delete a file/folder ................................................................................
+76
+10.3.2 Rename a file/folder .............................................................................
+76
+10.3.3 Create new folder .................................................................................
+76
+10.3.4 Copy and paste files .............................................................................
+77
+10.4 Setting limit editor ..................................................................................
+77
+10.5 Measure limit editor ...............................................................................
+78
+10.6 Production statistics ..............................................................................
+79
+10.7 Quality functions ....................................................................................
+80
+10.8 User defined synergic data ...................................................................
+81
+10.8.1 Specify voltage/wire co-ordinates.........................................................
+81
+10.8.2 Specify valid wire/gas combination ......................................................
+82
+10.8.3 Create your own wire/gas alternative ...................................................
+83
+10.9 Calendar ..................................................................................................
+84
+10.10 User accounts .........................................................................................
+84
+10.11 Unit information ......................................................................................
+86
+11 ORDERING SPARE PARTS ........................................................................
+87
+WIRE AND GAS DIMENSIONS ...........................................................................
+88
+ORDERING NUMBERS .......................................................................................
+93
+ACCESSORIES ...................................................................................................
+94
+Rights reserved to alter specifications without notice.
+1 SAFETY
+0460 896 601 - 6 - ? ESAB AB 2024
+1 SAFETY
+NOTE!
+The unit is tested by ESAB in a general set-up. The responsibility for safety and
+function, of the specific set-up, lies with the integrator.
+Users of ESAB equipment have the ultimate responsibility for ensuring that anyone who
+works on or near the equipment observes all the relevant safety precautions. Safety
+precautions must meet the requirements that apply to this type of equipment. The following
+recommendations should be observed in addition to the standard regulations that apply to
+the workp

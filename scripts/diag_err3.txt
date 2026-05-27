@@ -1,0 +1,32 @@
+Total RENEGADE error_code chunks: 16
+  [0] error_number=38 heading=Error 38 chunk_idx=34
+  [4] error_number=1 heading=Error 1 chunk_idx=125
+  [5] error_number=2 heading=Error 2 chunk_idx=126
+  [6] error_number=3 heading=Error 3 chunk_idx=127
+  [7] error_number=4 heading=Error 4 chunk_idx=128
+  [8] error_number=5 heading=Error 5 chunk_idx=129
+  [9] error_number=6 heading=Error 6 chunk_idx=130
+  [13] error_number=7 heading=Error 7 chunk_idx=134
+  [14] error_number=8 heading=Error 8 chunk_idx=135
+
+Direct metadata query for error_number='3' + product RENEGADE: 1 results
+  Text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Error code descriptions | Chunk 128] Err 3 Power supply fault The power supply to the power source is to
+
+Extracted error_num from 'error 3 on renegade': 3
+
+Stage A (product filter): 10 results
+  [0] dist=0.552 heading=9 ERROR CODES err_num=None
+       text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > General | Chunk 124] 9 ERROR CODES 0463 420 001 - 33 -
+  [1] dist=0.643 heading=4 INSTALLATION err_num=None
+       text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 4 INSTALLATION > General | Chunk 55] 4 INSTALLATION 0463 420 001 - 10 
+  [2] dist=0.648 heading=4 INSTALLATION err_num=None
+       text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 4 INSTALLATION > General | Chunk 65] 4 INSTALLATION 0463 420 001 - 14 
+
+Stage B (type filter): 10 results
+  [0] dist=0.552 heading=9 ERROR CODES err_num=None
+  [1] dist=0.655 heading=9.1 Error code descriptions err_num=None
+  [2] dist=0.681 heading=Error 4 err_num=4
+
+Stage C (exact metadata): 1 results
+  [0] dist=0.743 heading=Error 3 err_num=3
+       text: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Error code descriptions | Chunk 128] Err 3 Power supply fault The power supply to the power source is to

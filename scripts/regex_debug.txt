@@ -1,0 +1,26 @@
+Error code Description
+, with the result that information has been lost.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+-circuit voltage
+The open-circuit voltage has been too high.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+.
+This error can be caused by a brake in the connection (i.e. the CAN cable)
+between the welding data unit and an other unit. Which unit it concerns is
+displayed in the error log.
+Action: Check the CAN cabling. If the error persists, send for a service
+technician.
+-driven memory
+The battery has lost voltage
+Action: Turn off the mains power supply to reset the unit. The control panel
+is reset. The settings are in English, with MIG/MAG, SHORT/SPRAY , Fe,
+CO2, 1.2 mm. If the error persists, send for a service technician.
+.
+Action: Turn off the
+
+=== TEXT AFTER '10.1.1 Error code descriptions' (3000 chars) ===
+10.1.1 Error code descripti
+
+Matches count: 0

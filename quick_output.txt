@@ -1,0 +1,133 @@
+﻿Total chunks in index: 721
+
+=== INTENT CLASSIFICATION ===
+  [OK] intent=esab_knowledge            conf=0.70 prods=[] | 'what is crater fill'
+  [OK] intent=esab_knowledge            conf=0.80 prods=[] | 'what is burnback time'
+  [OK] intent=esab_knowledge            conf=0.70 prods=[] | 'what is hot start'
+  [OK] intent=esab_knowledge            conf=0.80 prods=[] | 'what is wire feed speed'
+  [OK] intent=esab_knowledge            conf=0.70 prods=[] | 'what is synergic welding'
+  [OK] intent=esab_knowledge            conf=0.70 prods=[] | 'explain arc force'
+  [OK] intent=esab_knowledge            conf=0.80 prods=['ARISTO'] | 'what are the error codes for Aristo'
+  [OK] intent=esab_knowledge            conf=0.70 prods=['REMOTE'] | 'how to use the remote control'
+  [OK] intent=esab_knowledge            conf=0.60 prods=['REBEL'] | 'rebel service tool setup'
+  [OK] intent=esab_knowledge            conf=0.60 prods=['FEED 3004'] | 'feed 3004 maintenance procedure'
+  [OK] intent=esab_knowledge            conf=0.80 prods=['U82'] | 'U82 weld settings'
+  [OK] intent=esab_knowledge            conf=0.80 prods=['MA25'] | 'MA25 pulse parameters'
+  [MISS] intent=software_version          conf=0.80 prods=['ARISTO', 'W82'] | 'Aristo W82 installation'
+  [OK] intent=esab_knowledge            conf=0.70 prods=[] | 'what is WFS in MIG welding'
+
+=== KB SEARCH RESULTS ===
+
+Query: 'what is crater fill'
+  [OK] #1 dist=1.086 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 16] witch starts gas pre-flow (if used) (1) and strikes the arc. Releasing the tri
+  [OK] #2 dist=1.130 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 89] r fill E = Gas post-flow Functions when using 2-stroke control of the weldin
+  [HI] #3 dist=1.230 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 51] WELD DATA SETTING ┬╗ START DATA menu. Only applies to robot welding. Crater f
+
+Query: 'what is burnback time'
+  [OK] #1 dist=1.025 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 23] s off the welding current. T oo short a burnback time leaves a long piece of f
+  [OK] #2 dist=1.048 | [MA25 Pulse Manual.pdf]
+        [Document: MA25 Pulse Manual.pdf (MA25) | Chunk 19] o stop wire feeding (4s - 30s) T o leave the function hold the selec
+  [HI] #3 dist=1.273 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 53] G ┬╗ STOP DATA menu. 4 MIG/MAG WELDING 0460 896 601 - 30 - ┬⌐ ESAB AB 2024 Pin
+
+Query: 'what is hot start'
+  [OK] #1 dist=1.162 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 49] pport reversed wire feed. Start parameter R Start parameter R enables finetu
+  [HI] #2 dist=1.251 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 50] more energy during the weld start and ensure penetration. The speed is set r
+  [HI] #3 dist=1.276 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 17] ch (2) starts the welding process. At the end of welding, the welder presses t
+
+Query: 'what is wire feed speed'
+  [OK] #1 dist=1.072 | [Feed3004,4804 service manual.pdf]
+        [Document: Feed3004,4804 service manual.pdf (FEED3004) | Chunk 18] C11 is energised, its output transistor conducts and 
+  [OK] #2 dist=1.136 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 60] in secondary phase C = Spray in primary phase and pulsing in secondary phase
+  [OK] #3 dist=1.173 | [Feed3004,4804 service manual.pdf]
+        [Document: Feed3004,4804 service manual.pdf (FEED3004) | Chunk 6] manual. This manual contains details of design changes
+
+Query: 'what is synergic welding'
+  [OK] #1 dist=0.882 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 135] overwritten. Welding must last for longer than one second to be registered.
+  [OK] #2 dist=0.924 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 64] he arc length. A lower value gives a calmer arc with less spatter. The arc f
+  [OK] #3 dist=0.934 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 20] he PROCESS MENU. Synergy Every combination of wire type, wire diameter and gas
+
+Query: 'explain arc force'
+  [OK] #1 dist=1.169 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 36] poor fusion defects at the start of the weld. Setting of hot start time perfor
+  [HI] #2 dist=1.228 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 63] settings and the menu structure when selecting MMA and pressing SET. Setting
+  [HI] #3 dist=1.245 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 30] urrent to the set value (with slope up, if in use). At the end of welding, the
+
+Query: 'what are the error codes for Aristo'
+  [OK] #1 dist=0.545 | [Aristo comm error codes.pdf]
+        [Document: Aristo comm error codes.pdf (ARISTO) | Chunk 3] e  843-664-5539 FAX
+  [OK] #2 dist=0.555 | [Aristo comm error codes.pdf]
+        [Document: Aristo comm error codes.pdf (ARISTO) | Chunk 1] www.esabna.com  DATE: July 22, 2004 BULLETIN NO: M_04_012    
+  [OK] #3 dist=0.838 | [Aristo U5000i Service Manual.pdf]
+        [Document: Aristo U5000i Service Manual.pdf (ARISTO) | Chunk 105] 43 9280 LLC ESAB St Petersburg T el: +7 812 336 7080 F
+
+Query: 'how to use the remote control'
+  [OK] #1 dist=1.162 | [Aristo U5000i Service Manual.pdf]
+        [Document: Aristo U5000i Service Manual.pdf (ARISTO) | Chunk 99] ch the unit switches to energy- -saving mode. Water flo
+  [OK] #2 dist=1.169 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 85] ing procedure. 9.2.2 Configuration for digital remote control unit Without r
+  [OK] #3 dist=1.186 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 38] control panels should have program version 1.21 or higher, in order for the re
+
+Query: 'rebel service tool setup'
+  [OK] #1 dist=0.556 | [Rebel Service Tool Manual.pdf]
+        [Document: Rebel Service Tool Manual.pdf (REBEL) | Chunk 13] for respective OS version  - Example,  c:\Program Files (x8
+  [OK] #2 dist=0.581 | [Rebel Service Tool Manual.pdf]
+        [Document: Rebel Service Tool Manual.pdf (REBEL) | Chunk 17] Rebel_Service_Tool_64- bit_0A.14.00\Volume\setup.exe file. 
+  [OK] #3 dist=0.595 | [Rebel Service Tool Manual.pdf]
+        [Document: Rebel Service Tool Manual.pdf (REBEL) | Chunk 21] rvice_GUI.exe (listed Type as Application in the folder) fi
+
+Query: 'feed 3004 maintenance procedure'
+  [OK] #1 dist=0.883 | [Feed3004,4804 service manual.pdf]
+        [Document: Feed3004,4804 service manual.pdf (FEED3004) | Chunk 5] ut notice. READ THIS FIRST 0740 800 181 - 3 - ┬⌐ ESAB A
+  [OK] #2 dist=0.890 | [Feed3004,4804 service manual.pdf]
+        [Document: Feed3004,4804 service manual.pdf (FEED3004) | Chunk 12] 8 For serial number 745-xxx-xxxx Feed 3004 Machine ID
+  [OK] #3 dist=0.900 | [Feed3004,4804 service manual.pdf]
+        [Document: Feed3004,4804 service manual.pdf (FEED3004) | Chunk 6] manual. This manual contains details of design changes
+
+Query: 'U82 weld settings'
+  [OK] #1 dist=0.561 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 135] overwritten. Welding must last for longer than one second to be registered.
+  [OK] #2 dist=0.564 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 134] unctions MAIN MENU ┬╗ TOOLS ┬╗ QUALITY FUNCTIONS Quality functions keep track
+  [OK] #3 dist=0.573 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 34] Settings in the weld data setting menu 4.1.1 MIG/MAG welding with short-/spr
+
+Query: 'MA25 pulse parameters'
+  [OK] #1 dist=0.629 | [MA25 Pulse Manual.pdf]
+        [Document: MA25 Pulse Manual.pdf (MA25) | Chunk 38] 8 75 76 Ss (ER 347LSi) ArCO2 2.5 (M12) 39 40 77 78 79 Ss RFCW Ar+18%
+  [OK] #2 dist=0.725 | [MA25 Pulse Manual.pdf]
+        [Document: MA25 Pulse Manual.pdf (MA25) | Chunk 37] 2) 21 22 23 24 49 50 51 52 Ss (ER316LSi) He+7.5%Ar+2.5% CO2 (M12) 25
+  [OK] #3 dist=0.739 | [MA25 Pulse Manual.pdf]
+        [Document: MA25 Pulse Manual.pdf (MA25) | Chunk 27] eld current is 100┬áA and the Hot start amplitude is set to 10┬á%, the
+
+Query: 'Aristo W82 installation'
+  [OK] #1 dist=0.832 | [W82 Service Manual.pdf]
+        [Document: W82 Service Manual.pdf (W82) | Chunk 16] ring diagram as a form of index for the description of operation. Th
+  [OK] #2 dist=0.978 | [Aristo U5000i Service Manual.pdf]
+        [Document: Aristo U5000i Service Manual.pdf (ARISTO) | Chunk 69] Ordering no. 0458 847 880 The software update is made f
+  [OK] #3 dist=0.979 | [Aristo U5000i Service Manual.pdf]
+        [Document: Aristo U5000i Service Manual.pdf (ARISTO) | Chunk 105] 43 9280 LLC ESAB St Petersburg T el: +7 812 336 7080 F
+
+Query: 'what is WFS in MIG welding'
+  [OK] #1 dist=0.914 | [U6 Manual.pdf]
+        [Document: U6 Manual.pdf (U6) | Chunk 30] urrent to the set value (with slope up, if in use). At the end of welding, the
+  [OK] #2 dist=0.939 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 30] CONTROLSΓû║ MIG/MAG DEFAULTSΓû║ MMA DEFAULTSΓû║ FAST MODE SOFT KEYSΓû║ DOUBLE START 
+  [OK] #3 dist=1.030 | [U82 Manual.pdf]
+        [Document: U82 Manual.pdf (U82) | Chunk 32] aults, see the "MIG/MAG defaults" section. 3 MENUS 0460 896 601 - 19 - ┬⌐ ESA
+
+=== DONE ===

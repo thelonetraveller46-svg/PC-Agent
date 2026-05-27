@@ -1,0 +1,11 @@
+﻿--- TEST 1: Error 3 on Renegade (Deduplication Check) ---
+Top Result Heading: Error 3
+Top Result Error Num: 3
+Top Result text snippet: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 9 ERROR CODES > 9.1 Error code descriptions > Error code descriptions | Chunk 128] Err 3 Power suppl
+
+--- TEST 2: General technical query WITHOUT Product ---
+TRIGGERED PROMPT: Which machine or product are you getting this error or question on? (Intent: setting_explanation)
+
+--- TEST 3: General technical query WITH Product (Renegade) ---
+Top Result Heading: 6.4.1 Hidden MMA functions
+Top Result text snippet: [Source: Product_Renegade_Manual.pdf (RENEGADE) | 6 CONTROL PANEL > 6.4 MMA settings > 6.4.1 Hidden MMA functions | Chunk 109] 6.4.1 Hidden MMA functions There are hidden functions in the control pane

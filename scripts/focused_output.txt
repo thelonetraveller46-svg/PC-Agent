@@ -1,0 +1,37 @@
+﻿PAGE 3 L043: [17]
+PAGE 3 L045: [17]
+PAGE 5 L028: [9.17 Unit of length ..........................................................................................]
+PAGE 5 L042: [10.1.1 Error code descriptions ........................................................................]
+PAGE 17 L001: [0460 896 601 - 17 - ? ESAB AB 2024]
+PAGE 70 L009: [171113]
+PAGE 70 L017: [17]
+PAGE 70 L026: [10.1.1 Error code descriptions]
+PAGE 70 L027: [Error code Description]
+PAGE 72 L002: [Error code Description]
+PAGE 72 L012: [17 Lost contact with an other unit]
+PAGE 72 L045: [Error code from external source]
+
+--- Done ---
+
+=== TEXT AROUND 'Lost contact' (chars 108968 to 109968) ===
+B AB 2024
+Error code Description
+15 Message lost in bus communication
+The microprocessor is unable to process incoming messages sufficiently
+quickly, with the result that information has been lost.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+16 High open-circuit voltage
+The open-circuit voltage has been too high.
+Action: Turn off the mains power supply to reset the unit. If the error
+persists, send for a service technician.
+17 Lost contact with an other unit
+The current activities will be stopped and the welding start is prevented.
+This error can be caused by a brake in the connection (i.e. the CAN cable)
+between the welding data unit and an other unit. Which unit it concerns is
+displayed in the error log.
+Action: Check the CAN cabling. If the error persists, send for a service
+technician.
+19 Error in battery-driven memory
+The battery has lost voltage
+Action: Turn off the mains power supply to reset the unit. The cont

@@ -1,0 +1,11 @@
+bom_id,product_name,product_version,part_number,manufacturer,description,category
+BOM-001,WeldMaster ET300i,2.1,STM32F407VGT6,STMicroelectronics,MCU 32-bit ARM Cortex-M4,MCU
+BOM-001,WeldMaster ET300i,2.1,IRFB4110PBF,Infineon,MOSFET N-CH 100V 120A TO220,MOSFET
+BOM-001,WeldMaster ET300i,2.1,CRCW060310K0FKEA,Vishay,Resistor 10k Ohm 1%,Passive
+BOM-002,WeldMaster W750i,1.4,TMS320F28379D,Texas Instruments,MCU 32-bit DSP,MCU
+BOM-002,WeldMaster W750i,1.4,IRFB4110PBF,Infineon,MOSFET N-CH 100V 120A TO220,MOSFET
+BOM-002,WeldMaster W750i,1.4,GRM188R71C105KA12D,Murata,Capacitor 1uF 16V,Passive
+BOM-003,MotorDrive MD200,3.0,STM32F407VGT6,STMicroelectronics,MCU 32-bit ARM Cortex-M4,MCU
+BOM-003,MotorDrive MD200,3.0,IRS2453DPBF,Infineon,Gate Driver 600V,IC
+BOM-003,MotorDrive MD200,3.0,C0805C104K5RACTU,KEMET,Capacitor 0.1uF 50V,Passive
+BOM-003,MotorDrive MD200,3.0,RC0402FR-071KL,Yageo,Resistor 1k Ohm 1%,Passive

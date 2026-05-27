@@ -1,0 +1,1 @@
+Direct answer: Error 17 indicates "Lost contact with an other unit." This error can occur if there is a brake in the CAN cable connection between the welding data unit and another unit; the specific unit involved is displayed in the error log. Action: Check the CAN cabling. If the error persists, send for a service technician. (Source: U82 Manual.pdf, Chunk 125)

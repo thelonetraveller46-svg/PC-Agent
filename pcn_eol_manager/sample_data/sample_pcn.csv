@@ -1,0 +1,4 @@
+pcn_id,part_number,manufacturer,pcn_type,date_received,effective_date,description,impact_area,severity,assigned_to
+PCN-001,STM32F407VGT6,STMicroelectronics,Discontinuance,2024-01-15,2025-01-15,End of life notice for legacy silicon rev,Both,Critical,Alice Engineer
+PCN-002,IRFB4110PBF,Infineon,Change,2024-02-10,2024-05-10,Lead frame material change,Hardware,Medium,Bob Hardware
+PCN-003,CRCW060310K0FKEA,Vishay,Change,2024-03-01,2024-06-01,Top side marking removal,None,Low,Charlie QA

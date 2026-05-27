@@ -1,0 +1,60 @@
+﻿
+Testing Query: What is the duty cycle for Aristo Mig 5000i and Renegade?
+--------------------------------------------------
+2026-04-17 17:07:52,358 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-04-17 17:07:52,361 INFO sqlalchemy.engine.Engine SELECT query_history.id, query_history."query", query_history.intent, query_history.region, query_history.response, query_history.confidence, query_history.timestamp 
+FROM query_history ORDER BY query_history.timestamp DESC
+ LIMIT ? OFFSET ?
+2026-04-17 17:07:52,361 INFO sqlalchemy.engine.Engine [generated in 0.00016s] (1, 0)
+
+RAW RESPONSE:
+
+2026-04-17 17:09:15,618 INFO sqlalchemy.engine.Engine ROLLBACK
+≡ƒôä Document: Product_Aristo_U5000i_Servicemanual.pdf (ARISTO U5000I)  
+≡ƒôî Section(s): ┬ºGeneral ΓÇô General, ┬ºMMC Modules for Arc 5000i  
+
+**Duty Cycle Information**  
+- For Mig 5000i and AristoMig 5000i: "The duty cycle refers to the time as a percentage of a ten-minute period that you can weld at a certain load without overloading."  
+- Specific duty cycles listed in the manual:  
+  - Mig U5000i: 60% duty cycle (TIG), 100% duty cycle (MMA)  
+  - Mig 5000i: 60% duty cycle (MIG/MAG, MMA), with power settings at 500 A / 30 V and 400 A / 26 V  
+
+**Application Notes**  
+- The Arco 5000i is intended for coated electrodes (MMA welding).  
+- Two variants exist: with cooling unit or without.  
+
+ΓÜá∩╕Å Safety Notice: Not applicable in this context.  
+
+Source: Product_Aristo_U5000i_Servicemanual.pdf ┬ºGeneral ΓÇô General, ┬ºMMC Modules for Arc 5000i, ┬ºApplication class
+
+---
+
+≡ƒôä Document: Product Renegade Manual (0463420001)  
+≡ƒôî Section(s): ┬º10 ORDERING SPARE PARTS ΓÇô General, ┬º7.2 Cleaning instruction  
+
+[Answer here]  
+
+The duty cycle for the Aristo Mig 5000i and Renegade is not explicitly stated in the provided sections of the manual. The available content focuses on TIG welding (Section 5.4), MMA welding (Section 5.4), cleaning instructions (Section 7.2), and spare parts ordering details (Section 10).  
+
+ΓÜá∩╕Å Safety Notice: Not applicable for this query.  
+
+Source: Product_Renegade_Manual.pdf (RENEGADE) ┬º10 ΓÇô Ordering Numbers, Page 37; ┬º7.2 ΓÇô Cleaning instruction, Page 29
+
+---
+
+≡ƒôä Document: Product Aristo Remote Manual (UNKNOWN)
+≡ƒôî Section(s): ┬º2.1 Functions ΓÇô Duty Cycle Information
+
+[Answer here]
+- The provided manual does not explicitly state the duty cycle for either the Aristo Mig 5000i or Renegade models.
+- No duty cycle values are listed under any section related to operational parameters, specifications, or troubleshooting.
+- For accurate technical specifications such as duty cycle, consult the original manufacturer documentation or contact ESAB support directly.
+
+ΓÜá∩╕Å Safety Notice: Not applicable ΓÇö this query does not involve safety warnings from the provided context.
+
+Source: Product_Aristo_Remote_Manual.pdf (ARISTO REMOTE) | 2 OPERATION > 2.1 Functions | Chunk 9
+
+==================================================
+
+Γ£à SUCCESS: Correct Output Format detected.
+Γ£à SUCCESS: Multi-document retrieval confirmed.

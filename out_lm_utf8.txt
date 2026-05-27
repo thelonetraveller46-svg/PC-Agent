@@ -1,0 +1,33 @@
+﻿python : LM Studio API 
+Error 400: {"error":"The 
+number of tokens to keep 
+from the initial prompt 
+is greater than the 
+context length (n_keep: 
+4569>= n_ctx: 4096). Try 
+to load the model with a 
+larger context length, or 
+provide a shorter input."}
+At line:1 char:1
++ python 
+scripts/test_orch.py > 
+out_lm.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (L  
+  M Studio API E...hort   
+ er input."}:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+LM Studio error: Client 
+error '400 Bad Request' 
+for url 'http://localhost:
+1234/v1/chat/completions'
+For more information 
+check: https://developer.m
+ozilla.org/en-US/docs/Web/
+HTTP/Status/400

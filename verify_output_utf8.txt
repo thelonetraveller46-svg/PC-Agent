@@ -1,0 +1,70 @@
+﻿
+Testing Query: What is the duty cycle for Aristo Mig 5000i and Renegade?
+--------------------------------------------------
+2026-04-17 17:06:39,711 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-04-17 17:06:39,715 INFO sqlalchemy.engine.Engine SELECT query_history.id, query_history."query", query_history.intent, query_history.region, query_history.response, query_history.confidence, query_history.timestamp 
+FROM query_history ORDER BY query_history.timestamp DESC
+ LIMIT ? OFFSET ?
+2026-04-17 17:06:39,715 INFO sqlalchemy.engine.Engine [generated in 0.00015s] (1, 0)
+python : LM Studio API 
+Error 400: {"error":"The 
+number of tokens to keep 
+from the initial prompt 
+is greater than the 
+context length (n_keep: 
+4465>= n_ctx: 4096). Try 
+to load the model with a 
+larger context length, or 
+provide a shorter input."}
+At line:1 char:1
++ python scripts/verify_ma
+nual_intelligence.py > 
+verify_output.txt 2>&1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (L  
+  M Studio API E...hort   
+ er input."}:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+LM Studio error: Client 
+error '400 Bad Request' 
+for url 'http://localhost:
+1234/v1/chat/completions'
+For more information 
+check: https://developer.m
+ozilla.org/en-US/docs/Web/
+HTTP/Status/400
+Traceback (most recent 
+call last):
+  File "C:\Users\bilamy\De
+sktop\Robot\PC_Bot\product
+-care-agent\scripts\verify
+_manual_intelligence.py", 
+line 28, in verify
+    print(res.answer)
+    ~~~~~^^^^^^^^^^^^
+  File "C:\Python313\Lib\e
+ncodings\cp1252.py", line 
+19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ~~~~~~~~~~~~~~~
+~~~~~~^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\U0001f4c4' in position 
+0: character maps to 
+<undefined>
+
+RAW RESPONSE:
+
+2026-04-17 17:07:22,602 INFO sqlalchemy.engine.Engine ROLLBACK

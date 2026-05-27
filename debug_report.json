@@ -1,0 +1,188 @@
+{
+  "query": "What is error 17 on the U82?",
+  "product_id": "U82",
+  "initial_results": [
+    {
+      "distance": 0.8741964101791382,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 120]\nhich the error has occurred\n\u2022 The unit in which the error has occurred\n\u2022 The error code\n\u2022 Additional data depending on the error code, for example the unit"
+    },
+    {
+      "distance": 0.9244082570075989,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 129]\nsists, send for a service\ntechnician.\n64 Control type load error\nA not supported control type is sent from the U8 2 to the power source at start\nup/ recall"
+    },
+    {
+      "distance": 1.0256853103637695,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 126]\nff the mains power supply to reset the unit. The control panel\nis reset. The settings are in English, with MIG/MAG, SHORT/SPRAY , Fe,\nCO2, 1.2 mm. If the e"
+    },
+    {
+      "distance": 1.0767419338226318,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 125]\nincoming messages sufficiently\nquickly, with the result that information has been lost.\nAction: Turn off the mains power supply to reset the unit. If the e"
+    },
+    {
+      "distance": 1.0849909782409668,
+      "source": "u82 manual",
+      "category": "uploaded_document",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 115]\nre stored as xml files.\nThe USB memory must be formatted as FAT in order to work.\nInsert a USB memory in the control panel, see the \"File manager\" section."
+    },
+    {
+      "distance": 1.0909065008163452,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 123]\nfrom the DC voltage that supplies it.\nThe power unit is stopped and cannot be started.\nAction: Turn off the mains power supply to reset the unit. If the er"
+    },
+    {
+      "distance": 1.0929580926895142,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 150]\n\u00bb CHANGE USER\nWhen USER ACCOUNTS is ON, this menu is visible. It gives a possibility to change user.\nEnter a password for a user and log in or choose QUIT "
+    },
+    {
+      "distance": 1.105714201927185,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 124]\nhave lost contact with the control panel.\nAction: Check the equipment to ensure that only one wire feed unit or\nremote control unit is connected. If the er"
+    },
+    {
+      "distance": 1.10860276222229,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 127]\nent welding process will be\nstopped. This error does not disable any functions.\nAction: Review the handling of welding programs during welding. If the erro"
+    },
+    {
+      "distance": 1.1255005598068237,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 128]\nlow is not reached 10\nseconds after wake up from standby mode.\nAction: Check manual for connected units.\n30 Regulator time error level exceeded\nA too long "
+    },
+    {
+      "distance": 1.1302224397659302,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 29]\nr log\" section in the\n\"TOOLS\" chapter.\nVRD is active.\nA error has occured, see the\n\"Error log\" section in the\n\"TOOLS\" chapter.\nVRD is active. No errors.\nIco"
+    },
+    {
+      "distance": 1.1493724584579468,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 28]\nIcon for VRD\nand error indication\" section.\nE Recalled memory position number\nF Select the plus/minus knob marked\u00a0# to\nincrease or decrease a parameter\nvalu"
+    },
+    {
+      "distance": 1.149963617324829,
+      "source": "u82 manual",
+      "category": "uploaded_document",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 119]\nNERGIC DATA\u25ba\nCALENDAR\u25ba\nUSER ACCOUNTS\u25ba\nUNIT INFORMATION\u25ba\nQUIT\n10.1 Error log\nMAIN MENU \u00bb TOOLS \u00bb ERROR LOG\nError management codes are used to indicate that "
+    },
+    {
+      "distance": 1.1528105735778809,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 118]\ntes of no\nactivity.\nT o change setting, select the row and press ENTER.\nSet the feature Lighting display timer to ON in order to switch off the background "
+    },
+    {
+      "distance": 1.1677424907684326,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text_preview": "[Document: U82 Manual.pdf (U82) | Chunk 121]\nssor is unable to read/write from/to a certain memory position\nin its internal memory.\nThis error does not disable any functions.\nAction: Restart. If the e"
+    }
+  ],
+  "promoted_results": [
+    {
+      "adj_distance": -10.0,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 120]\nhich the error has occurred\n\u2022 The unit in which the error has occurred\n\u2022 The error code\n\u2022 Additional data depending on the error code, for example the unit that created the error\ncode\n\n--- PAGE 70 ---\n10 TOOLS\n0460 896 601 - 70 - \u00a9 ESAB AB 2024\nERROR LOG\nIndex Date Time Unit Error Data\n1\n2\n3\n121029\n121029\n171113\n13:29:16\n13:29:21\n09:38:49\n8\n8\n8\n19\n17\n19\n2\nError in battery-driven memory\nDELETE DELETE ALL UPDATE VIEW TOTAL QUIT\nUnits\n1 = cooling unit 4 = remote control unit\n2 = power source 5 = AC-unit\n3 = wire feed unit 8 = control panel\n10.1.1 Error code descriptions\nError code Description\n1 Failed checksum control in EPROM\nThere is a error in the program memory.\nThis error does not disable any functions.\nAction: Restart. If the error persists, send for a service technician.\n2 Failed RAM test in microprocessor\nThe microprocessor is unable to read/write from/to a certain memory position\nin its internal memory.\nThis error does not disable any functions.\nAction: Restart. If the error persists, send for a service technician."
+    },
+    {
+      "adj_distance": -10.0,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 125]\nincoming messages sufficiently\nquickly, with the result that information has been lost.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n16 High open-circuit voltage\nThe open-circuit voltage has been too high.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n17 Lost contact with an other unit\nThe current activities will be stopped and the welding start is prevented.\nThis error can be caused by a brake in the connection (i.e. the CAN cable)\nbetween the welding data unit and an other unit. Which unit it concerns is\ndisplayed in the error log.\nAction: Check the CAN cabling. If the error persists, send for a service\ntechnician.\n19 Error in battery-driven memory\nThe battery has lost voltage\nAction: Turn off the mains power supply to reset the unit. The control panel\nis reset. The settings are in English, with MIG/MAG, SHORT/SPRAY , Fe,\nCO2, 1.2 mm. If the error persists, send for a service technician."
+    },
+    {
+      "adj_distance": 0.12440825700759894,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 129]\nsists, send for a service\ntechnician.\n64 Control type load error\nA not supported control type is sent from the U8 2 to the power source at start\nup/ recalled memory.\nAction: Change the regulator type.\n70 Current measurement value limit passed\nThe current measurement values have exceeded their limits.\nAction: Check that the current limit is correctly set as well as the quality of\nthe joint.\n71 Voltage measurement value limit passed\nThe voltage measurement values have exceeded their limits.\nAction: Check that the voltage limit is correctly set as well as the quality of\nthe joint.\n72 Power measurement value limit passed\nThe power measurement values have exceeded their limits.\nAction: Check that the power limit is correctly set as well as the quality of\nthe joint.\n\n--- PAGE 74 ---\n10 TOOLS\n0460 896 601 - 74 - \u00a9 ESAB AB 2024\nError code Description"
+    },
+    {
+      "adj_distance": 0.2256853103637696,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 126]\nff the mains power supply to reset the unit. The control panel\nis reset. The settings are in English, with MIG/MAG, SHORT/SPRAY , Fe,\nCO2, 1.2 mm. If the error persists, send for a service technician.\n22 Overflow in transmit buffer\nThe control panel is unable to transmit information to the other units at a\nsufficiently high speed.\nAction: Turn off the mains power supply to reset the unit.\n23 Overflow in receive buffer\nThe control panel is unable to process information from the other units at a\nsufficiently high speed.\nAction: Turn off the mains power supply to reset the unit.\n25 Incompatible weld data format\nAttempt to store weld data on a USB memory. The USB memory has a\ndifferent data format that the weld data memory.\nAction: Use a different USB memory.\n26 Watchdog reset triggered (Program error)\nSomething has prevented the processor from performing its normal tasks in\nthe program.\nThe program restarts automatically. The current welding process will be\nstopped. This error does not disable any functions.\nAction: Review the handling of welding programs during welding. If the error\nis repeated, send for a service technician."
+    },
+    {
+      "adj_distance": 0.28499097824096686,
+      "source": "u82 manual",
+      "category": "uploaded_document",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 115]\nre stored as xml files.\nThe USB memory must be formatted as FAT in order to work.\nInsert a USB memory in the control panel, see the \"File manager\" section.\nSelect QUALITY FUNCTION LOG , press EXPORT.\nThe file is in a folder called QData. QData is created automatically when you insert a USB\nmemory.\nFor information about Export/Import, see the \"Export/Import\" section.\n9.16 Maintenance\nMAIN MENU \u00bb CONFIGURATION \u00bb MAINTENANCE\nIn this menu you set the maintenance interval, i.e. the number of weld starts executed before\nmaintenance should be performed (e.g. change of contact tip). Specify the number of weld\nstarts after which maintenance should be performed, by selecting the MAINTENANCE\nINTERVAL row and pressing ENTER. Then adjust the plus/minus knobs until you arrive at\nyour value. When the interval has been passed, fault code 54 is displayed in the error log.\nReset by pressing the RESET soft key.\nWhen TOTAL RUNNING TIME LIMIT is selected instead of the number of starts, an\nauthorised ESAB service technician is contacted.\n\n--- PAGE 67 ---"
+    },
+    {
+      "adj_distance": 0.2909065008163453,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 123]\nfrom the DC voltage that supplies it.\nThe power unit is stopped and cannot be started.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n8 DC voltage 1 outside safe limits\nThe battery on the circuit board inside the W8 2 control unit needs to be\nreplaced. If it is not replaced, the entire contents of the battery-backed\nmemory will be lost at power off.\nAction: Contact an authorised ESAB service technician.\n9 Power supply 2\nError code from external source\nAction: Check manual for connected units.\n10 Power supply 3\nError code from external source\nAction: Check manual for connected units.\n11 Servo error\nError code from external source\nAction: Check manual for connected units.\n12 Warning state in bus interface\nThe load on the system CAN bus is temporarily too high.\nThe power unit or wire feed unit may have lost contact with the control panel.\nAction: Check the equipment to ensure that only one wire feed unit or\nremote control unit is connected. If the error persists, send for a service\ntechnician."
+    },
+    {
+      "adj_distance": 0.3057142019271851,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 124]\nhave lost contact with the control panel.\nAction: Check the equipment to ensure that only one wire feed unit or\nremote control unit is connected. If the error persists, send for a service\ntechnician.\n14 Buss off state - communication breakdown\nThe system's CAN bus has temporarily ceased to work due to excessive\nload.\nThe current welding process is stopped.\nAction: Check the equipment to ensure that only one wire feed unit or\nremote control unit is connected. Turn off the mains power supply to reset\nthe unit. If the error persists, send for a service technician.\n\n--- PAGE 72 ---\n10 TOOLS\n0460 896 601 - 72 - \u00a9 ESAB AB 2024\nError code Description\n15 Message lost in bus communication\nThe microprocessor is unable to process incoming messages sufficiently\nquickly, with the result that information has been lost.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician."
+    },
+    {
+      "adj_distance": 0.3086027622222901,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 127]\nent welding process will be\nstopped. This error does not disable any functions.\nAction: Review the handling of welding programs during welding. If the error\nis repeated, send for a service technician.\n27 No more wire detected\nOut of wire / Hardware trap error\nError code from external source\nAction: Check manual for connected units.\n\n--- PAGE 73 ---\n10 TOOLS\n0460 896 601 - 73 - \u00a9 ESAB AB 2024\nError code Description\n28 Stack overflow\nProgram execution does not work.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n29 No water flow detected\nNo cooling water flow\nError code from external source\nThis error is generated if sufficient cooling water flow is not reached 10\nseconds after wake up from standby mode.\nAction: Check manual for connected units.\n30 Regulator time error level exceeded\nA too long regulator time has occured (only in MIG/MAG)."
+    },
+    {
+      "adj_distance": 0.3255005598068238,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 128]\nlow is not reached 10\nseconds after wake up from standby mode.\nAction: Check manual for connected units.\n30 Regulator time error level exceeded\nA too long regulator time has occured (only in MIG/MAG).\n32 No gas flow detected\nError code from external source\nAction: Check manual for connected units.\n54 Service interval passed\nThe service interval for changing the contact tip has passed.\nAction: Replace contact tip.\n60 Communication error\nThe system's internal CAN-bus has temporarily stopped working due to the\nload being too high. The current welding process stops.\nAction: Check that all the equipment is correctly connected. Turn off the\nmains power supply to reset the unit. If the error persists, send for a service\ntechnician.\n64 Control type load error\nA not supported control type is sent from the U8 2 to the power source at start\nup/ recalled memory.\nAction: Change the regulator type."
+    },
+    {
+      "adj_distance": 0.33022243976593024,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 29]\nr log\" section in the\n\"TOOLS\" chapter.\nVRD is active.\nA error has occured, see the\n\"Error log\" section in the\n\"TOOLS\" chapter.\nVRD is active. No errors.\nIcon not displayed. VRD not active. No errors.\nNOTE!\nThe VRD function works for power sources where it is implemented.\n2.6 General information about settings\nThere are three main types of setting:\n\u2022 Setting of numerical values\n\u2022 Setting with given alternatives\n\u2022 Setting of ON/OFF mode\n2.6.1 Setting of numerical values\nWhen setting a numerical value, one of the two plus/minus knobs is used to increase or\ndecrease a given value. A number of values can also be altered from the remote control unit.\n\n--- PAGE 15 ---\n2 INTRODUCTION\n0460 896 601 - 15 - \u00a9 ESAB AB 2024\n2.6.2 Setting with given alternatives\nSome settings are made by selecting an alternative from a list.\nSuch a list might look like this:\nHere the cursor is placed on the row for MIG/MAG. By pressing ENTER in this position, the\nMIG/MAG alternative is selected. If you want to choose another alternative instead, position\nthe cursor on the correct row by stepping up or down with the left knob. Then press ENTER.\nExit the list without making a selection by pressing QUIT."
+    },
+    {
+      "adj_distance": 0.34937245845794684,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 28]\nIcon for VRD\nand error indication\" section.\nE Recalled memory position number\nF Select the plus/minus knob marked\u00a0# to\nincrease or decrease a parameter\nvalue.\nG Measured motor current\n\n--- PAGE 14 ---\n2 INTRODUCTION\n0460 896 601 - 14 - \u00a9 ESAB AB 2024\nH Select the plus/minus knob marked\u00a0* to\nincrease or decrease a parameter\nvalue.\nI Editing mode, editing memory position\n2.5.2 Icon for VRD and error indication\nThis icon is used for two independent indications:\n\u2022 Display status of VRD in the connected power source\n\u2022 Indicate if a error has occured\nThe VRD function ensures that the open-circuit voltage does not exceed 35 V when welding\nis not being carried out. In the power source the VRD function is blocked when the system\nsenses that welding has started. An active or not active VRD function is indicated in the\nsame icon as it is indicated if a error has occured. See the table below.\nIcon VRD status Error status\nVRD not active.\nA error has occured, see the\n\"Error log\" section in the\n\"TOOLS\" chapter.\nVRD is active.\nA error has occured, see the\n\"Error log\" section in the\n\"TOOLS\" chapter.\nVRD is active. No errors.\nIcon not displayed. VRD not active. No errors."
+    },
+    {
+      "adj_distance": 0.34996361732482917,
+      "source": "u82 manual",
+      "category": "uploaded_document",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 119]\nNERGIC DATA\u25ba\nCALENDAR\u25ba\nUSER ACCOUNTS\u25ba\nUNIT INFORMATION\u25ba\nQUIT\n10.1 Error log\nMAIN MENU \u00bb TOOLS \u00bb ERROR LOG\nError management codes are used to indicate that a error has occurred in the welding\nprocess. This is specified in the display with the aid of a popup menu. An exclamation mark\nappears in the top right corner of the display.\nNOTE!\ndisappears from the display as soon as you go into the error log menu.\nAll errors that arise during the use of the welding equipment are documented as error\nmessages in the error log. Up to 99 error messages can be saved. If the error log becomes\nfull, i.e. if 99 error messages have been saved, the oldest message is automatically deleted\nwhen the next error occurs.\nThe following information can be read in the error log menu:\n\u2022 The index number of the error\n\u2022 The date on which the error has occurred, format: YYMMDD\n\u2022 The time at which the error has occurred\n\u2022 The unit in which the error has occurred\n\u2022 The error code\n\u2022 Additional data depending on the error code, for example the unit that created the error\ncode\n\n--- PAGE 70 ---"
+    },
+    {
+      "adj_distance": 0.3528105735778809,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 118]\ntes of no\nactivity.\nT o change setting, select the row and press ENTER.\nSet the feature Lighting display timer to ON in order to switch off the background lighting after\nthree minutes of no activity.\nSet the feature to OFF to prevent switching off the background lighting. The display will stay\non all the time.\nThis feature is not available when using U8 2 in presentation mode together with W8 2.\n9.21 Remote supervision\nDefault set to ON.\nThe REMOTE SUPERVISION used to supervise the remote detection within the system.\n\u2022 OFF CONDITION: System will display an error when the remote is\nconnected/disconnected on the feeder and power source.\n\u2022 ON CONDITION: It would prevent errors when the remote is connected/disconnected\non the feeder and power source.\n\n--- PAGE 69 ---\n10 TOOLS\n0460 896 601 - 69 - \u00a9 ESAB AB 2024\n10 TOOLS\nMAIN MENU \u00bb TOOLS\nTOOLS\nERROR LOG\u25ba\nEXPORT/IMPORT\u25ba\nFILE MANAGER\u25ba\nSETTING LIMIT EDITOR\u25ba\nMEASURE LIMIT EDITOR\u25ba\nPRODUCTION STATISTICS\u25ba\nQUALITY FUNCTIONS\u25ba\nUSER DEFINED SYNERGIC DATA\u25ba\nCALENDAR\u25ba\nUSER ACCOUNTS\u25ba\nUNIT INFORMATION\u25ba\nQUIT\n10.1 Error log\nMAIN MENU \u00bb TOOLS \u00bb ERROR LOG\nError management codes are used to indicate that a error has occurred in the welding\nprocess."
+    },
+    {
+      "adj_distance": 0.3677424907684327,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 121]\nssor is unable to read/write from/to a certain memory position\nin its internal memory.\nThis error does not disable any functions.\nAction: Restart. If the error persists, send for a service technician.\n3 Failed external RAM test\nThe microprocessor is unable to read/write from/to a certain memory position\nin its external memory.\nThis error does not disable any functions.\nAction: Restart. If the error persists, send for a service technician.\n4 Drop down in 5V supply line\nThe power supply voltage is too low.\nThe current welding process is stopped, and cannot be restarted.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n5 DC voltage outside limits\nThe voltage is too low or too high. T oo high a voltage can be due to severe\ntransients on the mains power supply or to a weak power supply (high\ninductance of the supply or loss of a phase).\nThe power unit is stopped, and cannot be restarted.\nAction: Turn off the mains power supply to reset the unit. If the error\npersists, send for a service technician.\n\n--- PAGE 71 ---"
+    },
+    {
+      "adj_distance": 0.3929580926895142,
+      "source": "u82 manual",
+      "category": "error_description",
+      "text": "[Document: U82 Manual.pdf (U82) | Chunk 150]\n\u00bb CHANGE USER\nWhen USER ACCOUNTS is ON, this menu is visible. It gives a possibility to change user.\nEnter a password for a user and log in or choose QUIT to return to the TOOLS menu.\n\n--- PAGE 86 ---\n10 TOOLS\n0460 896 601 - 86 - \u00a9 ESAB AB 2024\nCHANGE USER\nENTER PASSWORD\n\u00a0\u00a0\n\u00a0\n\u00a0\n-\nQUIT LOGIN ENTER\nPASSWRD\n10.11 Unit information\nMAIN MENU \u00bb TOOLS \u00bb UNIT INFORMATION\nIn this menu you can see the following information:\n\u2022 Machine ID\n\u2022 Node ID\n2 = power source\n3 = wire feed\n8 = control panel\n\u2022 Software Version\nUNIT INFORMATION\nMachine ID Node ID Software Version\n44\n23\n5\n8\n2\n3\n1.00A\n2.00A\n1.18A\nWELD DATA UNIT\nQUIT\n\n--- PAGE 87 ---\n11 ORDERING SPARE PARTS\n0460 896 601 - 87 - \u00a9 ESAB AB 2024\n11 ORDERING SPARE PARTS\nCAUTION!\nRepair and electrical work should be performed by an authorised service technician.\nUse only original spare and wear parts.\nU82 is designed and tested in accordance with the international and European standards\n60974-1 and 60974-10. It is the obligation of the service unit which has carried out the\nservice or repair work to make sure that the product still conforms to the said standard."
+    }
+  ]
+}

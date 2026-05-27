@@ -1,0 +1,63 @@
+﻿2026-04-17 16:24:39,255 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-04-17 16:24:39,256 INFO sqlalchemy.engine.Engine INSERT INTO query_history ("query", intent, region, response, confidence, timestamp) VALUES (?, ?, ?, ?, ?, ?)
+2026-04-17 16:24:39,256 INFO sqlalchemy.engine.Engine [generated in 0.00022s] ('what is hidden MMA function?', 'esab_knowledge', 'Global', 'Which machine or product are you getting this error or question on?', 0.0, '2026-04-17 10:54:39.256237')
+2026-04-17 16:24:39,258 INFO sqlalchemy.engine.Engine COMMIT
+2026-04-17 16:24:39,260 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-04-17 16:24:39,262 INFO sqlalchemy.engine.Engine SELECT query_history.id, query_history."query", query_history.intent, query_history.region, query_history.response, query_history.confidence, query_history.timestamp 
+FROM query_history ORDER BY query_history.timestamp DESC
+ LIMIT ? OFFSET ?
+2026-04-17 16:24:39,262 INFO sqlalchemy.engine.Engine [generated in 0.00012s] (1, 0)
+python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python 
+scripts/test_crash.py > 
+test_out.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (T  
+  raceback (most recent   
+  call last)::String)     
+[], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+  File "C:\Users\bilamy\De
+sktop\Robot\PC_Bot\product
+-care-agent\scripts\test_c
+rash.py", line 30, in test
+    res = await orchestrat
+or.process_query(request, 
+session)
+          ^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+  File "C:\Users\bilamy\De
+sktop\Robot\PC_Bot\product
+-care-agent\backend\agent\
+orchestrator.py", line 
+111, in process_query
+    answer = await 
+capability.process(
+             
+^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\bilamy\De
+sktop\Robot\PC_Bot\product
+-care-agent\backend\agent\
+capabilities\esab_knowledg
+e.py", line 327, in 
+process
+    current_max = 6 if 
+is_error_query else 
+MAX_CONTEXT_CHUNKS
+                       
+^^^^^^^^^^^^^^
+NameError: name 
+'is_error_query' is not 
+defined
+2026-04-17 16:24:39,818 INFO sqlalchemy.engine.Engine ROLLBACK
